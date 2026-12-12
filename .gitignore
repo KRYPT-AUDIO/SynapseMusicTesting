@@ -1,0 +1,39 @@
+# Secrets
+.synapse-modal-api-key
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Generated audio and model data
+generated/
+outputs/
+.cache/
+models/
+checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.pid
+.DS_Store
+
+# Backups
+*.bak
+*.backup
+*.bak-*
+
+# Backup scripts
+*_backup.py
+*.backup-*
